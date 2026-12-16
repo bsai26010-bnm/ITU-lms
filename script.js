@@ -1,0 +1,1 @@
+console.log("ITU LMS is running!");
